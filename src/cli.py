@@ -352,7 +352,7 @@ def audit_round2_results(
     ] = PROJECT_ROOT / "data" / "processed" / "audit_round2" / "audit_sampling_report.md",
     old_labels: Annotated[
         Path | None, typer.Option(help="Optional earlier Chapainawabganj labels")
-    ] = PROJECT_ROOT / "temporary doc share" / "audit_labeled.csv",
+    ] = PROJECT_ROOT / "data" / "audit" / "audit_labeled.csv",
 ) -> None:
     """Summarize Round 2 blinded candidate labels and agreement."""
     for path in (sheet_a, sheet_b, key, sampling_report):

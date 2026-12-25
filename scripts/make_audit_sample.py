@@ -202,7 +202,7 @@ Use only the blind sheet assigned to you. Do not look at model confidence.
 def make_audit_sample(
     output_dir: Path = OUTPUT_DIR,
     *,
-    old_labels_path: Path = ROOT / "temporary doc share/audit_labeled.csv",
+    old_labels_path: Path = ROOT / "data/audit/audit_labeled.csv",
     overlap_count: int = 20,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Create 100 stratified candidate rows, blind sheets, key, and reports."""
@@ -295,7 +295,7 @@ def main() -> None:
     """Create the standard Round 2 candidate label kit."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR)
-    parser.add_argument("--old-labels", type=Path, default=ROOT / "temporary doc share/audit_labeled.csv")
+    parser.add_argument("--old-labels", type=Path, default=ROOT / "data/audit/audit_labeled.csv")
     args = parser.parse_args()
     make_audit_sample(args.output_dir, old_labels_path=args.old_labels)
 

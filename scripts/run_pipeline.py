@@ -18,7 +18,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_AUDIT_LABELS = ROOT / "temporary doc share" / "audit_labeled.csv"
+DEFAULT_AUDIT_LABELS = ROOT / "data" / "audit" / "audit_labeled.csv"
 
 
 def osm_cache_complete(

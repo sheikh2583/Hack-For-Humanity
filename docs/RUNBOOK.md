@@ -84,7 +84,7 @@ including latitude and longitude. A district summary appears when a specific
 district is selected. See [`DASHBOARD_GUIDE.md`](DASHBOARD_GUIDE.md) for the
 field definitions and responsive layout.
 
-When `temporary doc share/audit_labeled.csv` is present, the pipeline also runs
+When `data/audit/audit_labeled.csv` is present, the pipeline also runs
 `kilnwatch audit-results --labels` on it after scoring and refreshes
 `docs/AUDIT_SUMMARY.md`. To use another labelled audit file, pass
 `--audit-labels path\to\audit_labeled.csv` to `scripts/run_pipeline.py`. The
